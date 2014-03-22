@@ -7,7 +7,7 @@ This page will be used as a centralized location to collect a list of Dockerfile
 {| class="wikitable" style="text-align: center;"
 !colspan="4"|Dockerfiles TODO
 |-
-|| Dockerfile || Description || Status || Comment 
+|| '''Dockerfile''' || '''Description''' || '''Status''' || '''Comment''' 
 |-
 ||    cake       || provides a web server || incomplete ||
 |-
