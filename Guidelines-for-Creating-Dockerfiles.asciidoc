@@ -1,0 +1,12 @@
+.README
+We would like to provide a consistent experience for consumers of Dockerfiles.  We are providing some guidelines here that will help here.
+
+* Each Dockerfile example should inlude a README.
+** Each README should have at least the following:
+*** The version of Docker that it was created and tested on.
+*** Instructions on how to build the Docker image.
+*** Instructions on how to run the Docker image
+
+
+
+
