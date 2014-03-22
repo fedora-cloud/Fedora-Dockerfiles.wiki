@@ -1,0 +1,51 @@
+= Welcome to the Fedora Dockerfiles Wishlist =
+
+== Introduction ==
+This page will be used as a centralized location to collect a list of Dockerfiles that need to be created for Fedora.
+
+=== Template ===
+{| class="wikitable" style="text-align: center;"
+!colspan="4"|Dockerfiles
+|-
+| '''Dockerfile''' || '''Description''' || '''Status''' || '''Comment''' ||
+|-
+| dockerfile 1 || provides a web server || complete ||License issue! ||
+|-
+| dockerfile 2 || provides php || incomplete || 
+|-
+| dockerfile 3 || provides a database server || incomplete || 
+|-
+| dockerfile 4 || provides x server || incomplete  || 
+|}
+
+=== Dockerfiles ===
+
+{| class="wikitable" style="text-align: center;"
+!colspan="4"|Dockerfiles
+|-
+|| Dockerfile || Description || Status || Comment 
+|-
+||    cake       || provides a web server || incomplete || 
+|-
+||  fedora-fas|| provides php || incomplete || 
+|-
+||   gitlab   || provides a database server || incomplete || 
+|-
+||   hadoop   || distributed / big data in a container || incomplete  || 
+|-
+||   java     || java in a container || incomplete  || 
+|-
+||  lighttpd  || web server || incomplete  || 
+|-
+||  mariadb   || provides a database server || incomplete  || 
+|-
+||  pelican   || blog software || incomplete  || 
+|-
+||  python    || python in a container || incomplete  || 
+|-
+||  ruby      || ruby in a container || incomplete  || 
+|-
+||  skysql    || provides a database || incomplete  || 
+|-
+||  wordpress || wordpress blog in a container || incomplete  || 
+|}
