@@ -16,7 +16,7 @@ Don't include executable scripts.  Just provide the scripts and mark them execut
 [source, bash]
 --
 ADD ./script.sh /usr/bin/
-RUN chmod -v 775 /usr/bin/script.sh
+RUN chmod -v +x /usr/bin/script.sh
 --
 
 
