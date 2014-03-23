@@ -13,6 +13,7 @@ We would like to provide a consistent experience for consumers of Dockerfiles.  
 *** If the container is running MongoDB, show how to connect to it with the MongoDB client (mongo --port 49127).  If the container is running a web server, show how to access the web site (curl http://localhost:49127), etc...
 
 * Don't include executable scripts.  Just provide the scripts and mark them executable in the Dockerfile.  For example:
+
 [source, bash]
 --
 ADD ./script.sh /usr/bin/
