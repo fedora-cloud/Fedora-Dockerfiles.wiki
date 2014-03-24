@@ -19,5 +19,4 @@ We would like to provide a consistent experience for consumers of Dockerfiles.  
 ADD ./script.sh /usr/bin/
 RUN chmod -v +x /usr/bin/script.sh
 --
-
-
+* If creating a container for a language, like Python, please include the version of that language.
