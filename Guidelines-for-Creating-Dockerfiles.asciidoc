@@ -20,3 +20,8 @@ ADD ./script.sh /usr/bin/
 RUN chmod -v +x /usr/bin/script.sh
 --
 * If creating a container for a language, like Python, please include the version of that language.
+* If using yum as part of the build process, run a clean after to reduce the amount of space taken.
+[source, bash]
+--
+RUN yum -y update; yum -y install pkg1 pkg2; yum clean all
+--
