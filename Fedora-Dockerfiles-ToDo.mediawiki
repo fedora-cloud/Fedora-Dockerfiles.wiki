@@ -24,6 +24,8 @@ This page will be used as a centralized location to collect a list of Dockerfile
 |-
 ||  python    || python in a container || incomplete  || 
 |-
+||  redis      || redis in a container || incomplete  || 
+|-
 ||  ruby      || ruby in a container || incomplete  || 
 |-
 ||  skysql    || provides a database || incomplete  || 
