@@ -22,7 +22,7 @@ This page will be used as a centralized location to collect a list of Dockerfile
 |-
 ||  pelican   || blog software || incomplete  || 
 |-
-||  redis      || redis in a container || incomplete  || 
+||  redis      || redis in a container || incomplete  || Complete
 |-
 ||  ruby      || ruby in a container || incomplete  || 
 |-
