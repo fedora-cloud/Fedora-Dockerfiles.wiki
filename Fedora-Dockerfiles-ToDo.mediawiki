@@ -8,15 +8,13 @@ This page will be used as a centralized location to collect a list of Dockerfile
 |-
 ||    cake       || provides a web server || incomplete ||
 |-
-||  fedora-fas|| provides php || incomplete || 
+||  fedora-fas|| provides Fedora Account System dev env || incomplete || 
 |-
-||   gitlab   || provides a database server || incomplete || 
+||   gitlab   || provides a GitLab DVCS server || incomplete || 
 |-
 ||   hadoop   || distributed / big data in a container || incomplete  || 
 |-
 ||   java     || java in a container || incomplete  || 
-|-
-||  lighttpd  || web server || incomplete  || 
 |-
 ||  mariadb   || provides a database server || incomplete  || 
 |-
