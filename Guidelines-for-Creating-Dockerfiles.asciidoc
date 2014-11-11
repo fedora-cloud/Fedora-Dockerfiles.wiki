@@ -5,7 +5,7 @@ We would like to provide a consistent experience for consumers of Dockerfiles.  
 ** The version of Docker that it was created and tested on.
 *** For example: Tested on Docker 0.9.0
 ** Instructions on how to build the Docker image.
-*** For example: docker build -rm -t example/example
+*** For example: docker build -rm -t example/example .
 ** Instructions on how to run the Docker image
 *** If the Dockerfile has to do with any container that needs to store persistent data outside the container, such as a database, the example needs to show how to do this.
 *** If the Dockerfile has an application that exposes ports, show how to perform a port to port mapping ( -p 80:80) and a random port mapping ( -p 80 ).
